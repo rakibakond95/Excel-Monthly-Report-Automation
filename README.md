@@ -6,7 +6,7 @@
 **Confidential:** For Internal Business Use  
 
 **Contact:** [LinkedIn](https://www.linkedin.com/in/rakibakond/) | Cell Phone: 01883799630 | Email: rakibakond95@gmail.com  
-**GitHub Repository:** [Link to Repo]
+**GitHub Repository:** [\[Link to Repo\]](https://github.com/rakibakond95/Excel-Monthly-Report-Automation/tree/main)
 
 ---
 
@@ -34,10 +34,10 @@ This automated solution was built to solve a critical question:
 Through Power Query cleaning, a live data validation log, and a VBA refresh workflow, this system ensures every KPI reflects real-time accuracy. What once took hours of manual aggregation now updates in seconds — empowering decision-makers with fresh intelligence at every refresh.
 
 ### Before Dropping New File
-![Before Refresh](page2-before.png)
+![Before Refresh](dataset/before%20dashboard.png)
 
 ### After Dropping New File
-![After Refresh](page2-after.png)
+![After Refresh](dataset/After%20Dashboard.png)
 
 ---
 
@@ -131,14 +131,15 @@ Retailers adopting this model can expect faster insights, improved accuracy, and
 **Deliverables:** Dashboard, KPI Insights, Log File, Power Query Workflow
 
 ### Dashboard Screenshots
-
+#### Before Cleaning Data
+![BeforeCleaning](dataset/Before%20cleaning.png)
 #### KPI and Insights Page
-![KPI Dashboard](page6-kpi.png)
+![KPI Dashboard](dataset/kpi%20and%20insight.png)
 
 #### Cleaned Data Page
-![Cleaned Data](page7-cleaned.png)
+![Cleaned Data](dataset/cleaned%20data.png)
 
 #### Log Page
-![Validation Log](page7-log.png)
+![Validation Log](dataset/log%20data.png)
 
 ---
